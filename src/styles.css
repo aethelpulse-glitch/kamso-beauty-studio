@@ -72,42 +72,75 @@
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
+  --color-rose-gold: var(--rose-gold);
+  --color-rose-gold-deep: var(--rose-gold-deep);
+  --color-blush: var(--blush);
+  --color-dusty-rose: var(--dusty-rose);
+  --color-champagne: var(--champagne);
+  --color-mauve: var(--mauve);
+  --color-lilac: var(--lilac);
+  --color-plum: var(--plum);
+  --color-plum-foreground: var(--plum-foreground);
+  --color-whatsapp: var(--whatsapp);
+  --color-whatsapp-foreground: var(--whatsapp-foreground);
+  --font-display: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --shadow-glass: var(--shadow-glass);
+  --shadow-lift: var(--shadow-lift);
 }
 
 :root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.129 0.042 264.695);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.129 0.042 264.695);
+  --radius: 1rem;
+  /* Soft cream, blush, dusty rose, champagne, rose gold, with mauve and lilac accents */
+  --background: oklch(0.975 0.012 55);
+  --foreground: oklch(0.26 0.045 0);
+  --card: oklch(0.992 0.006 40);
+  --card-foreground: oklch(0.26 0.045 0);
   --popover: var(--card);
   --popover-foreground: var(--card-foreground);
-  --primary: oklch(0.208 0.042 265.755);
-  --primary-foreground: oklch(0.984 0.003 247.858);
-  --secondary: oklch(0.968 0.007 247.896);
-  --secondary-foreground: oklch(0.208 0.042 265.755);
-  --muted: oklch(0.968 0.007 247.896);
-  --muted-foreground: oklch(0.554 0.046 257.417);
-  --accent: oklch(0.968 0.007 247.896);
-  --accent-foreground: oklch(0.208 0.042 265.755);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.929 0.013 255.508);
-  --input: oklch(0.929 0.013 255.508);
-  --ring: oklch(0.704 0.04 256.788);
-  --chart-1: oklch(0.646 0.222 41.116);
-  --chart-2: oklch(0.6 0.118 184.704);
-  --chart-3: oklch(0.398 0.07 227.392);
-  --chart-4: oklch(0.828 0.189 84.429);
-  --chart-5: oklch(0.769 0.188 70.08);
-  --sidebar: oklch(0.984 0.003 247.858);
-  --sidebar-foreground: oklch(0.129 0.042 264.695);
-  --sidebar-primary: oklch(0.208 0.042 265.755);
-  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-accent: oklch(0.968 0.007 247.896);
-  --sidebar-accent-foreground: oklch(0.208 0.042 265.755);
-  --sidebar-border: oklch(0.929 0.013 255.508);
-  --sidebar-ring: oklch(0.704 0.04 256.788);
+  --primary: oklch(0.47 0.105 5);
+  --primary-foreground: oklch(0.992 0.006 40);
+  --secondary: oklch(0.93 0.032 10);
+  --secondary-foreground: oklch(0.3 0.06 0);
+  --muted: oklch(0.95 0.018 30);
+  --muted-foreground: oklch(0.42 0.035 5);
+  --accent: oklch(0.93 0.032 310);
+  --accent-foreground: oklch(0.3 0.06 320);
+  --destructive: oklch(0.5 0.19 27);
+  --destructive-foreground: oklch(0.99 0.003 40);
+  --border: oklch(0.885 0.03 15);
+  --input: oklch(0.82 0.04 15);
+  --ring: oklch(0.6 0.1 8);
+  --chart-1: oklch(0.47 0.105 5);
+  --chart-2: oklch(0.72 0.08 45);
+  --chart-3: oklch(0.72 0.06 325);
+  --chart-4: oklch(0.88 0.045 305);
+  --chart-5: oklch(0.91 0.045 8);
+  --sidebar: var(--card);
+  --sidebar-foreground: var(--foreground);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--primary-foreground);
+  --sidebar-accent: var(--accent);
+  --sidebar-accent-foreground: var(--accent-foreground);
+  --sidebar-border: var(--border);
+  --sidebar-ring: var(--ring);
+
+  --rose-gold: oklch(0.74 0.08 45);
+  --rose-gold-deep: oklch(0.48 0.085 40);
+  --blush: oklch(0.915 0.045 8);
+  --dusty-rose: oklch(0.74 0.075 8);
+  --champagne: oklch(0.935 0.035 62);
+  --mauve: oklch(0.74 0.06 325);
+  --lilac: oklch(0.89 0.045 305);
+  --plum: oklch(0.24 0.05 355);
+  --plum-foreground: oklch(0.97 0.012 40);
+  --whatsapp: oklch(0.47 0.115 155);
+  --whatsapp-foreground: oklch(0.99 0.005 150);
+
+  --shadow-glass:
+    0 1px 0 0 color-mix(in oklab, white 80%, transparent) inset,
+    0 18px 40px -18px color-mix(in oklab, var(--primary) 35%, transparent);
+  --shadow-lift: 0 30px 60px -28px color-mix(in oklab, var(--plum) 45%, transparent);
 }
 
 .dark {
@@ -151,8 +184,163 @@
     border-color: var(--color-border);
   }
 
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    line-height: 1.08;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ring);
+    outline-offset: 3px;
+  }
+}
+
+/* Liquid glass surface: translucent, softly tinted, blurred backdrop. */
+@utility liquid-fill {
+  background:
+    radial-gradient(120% 90% at 10% 0%, color-mix(in oklab, white 88%, transparent), transparent 60%),
+    linear-gradient(
+      160deg,
+      color-mix(in oklab, white 70%, transparent),
+      color-mix(in oklab, var(--blush) 62%, transparent) 55%,
+      color-mix(in oklab, var(--lilac) 48%, transparent)
+    );
+  backdrop-filter: blur(18px) saturate(1.5);
+}
+
+@utility glass-card {
+  background: linear-gradient(
+    160deg,
+    color-mix(in oklab, white 86%, transparent),
+    color-mix(in oklab, var(--blush) 38%, transparent)
+  );
+  backdrop-filter: blur(14px) saturate(1.4);
+  border: 1px solid color-mix(in oklab, white 85%, transparent);
+  box-shadow: var(--shadow-glass);
+}
+
+/* Glass sphere used as a floating decorative element. */
+@utility glass-orb {
+  border-radius: 9999px;
+  background:
+    radial-gradient(circle at 30% 26%, color-mix(in oklab, white 95%, transparent) 0 9%, transparent 26%),
+    radial-gradient(circle at 68% 78%, color-mix(in oklab, var(--rose-gold) 55%, transparent), transparent 55%),
+    radial-gradient(circle at 50% 50%, color-mix(in oklab, var(--blush) 70%, transparent), color-mix(in oklab, var(--mauve) 45%, transparent));
+  box-shadow:
+    inset 0 -10px 24px color-mix(in oklab, var(--primary) 22%, transparent),
+    inset 0 8px 18px color-mix(in oklab, white 70%, transparent),
+    0 24px 40px -18px color-mix(in oklab, var(--primary) 45%, transparent);
+}
+
+@utility eyebrow {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--rose-gold-deep);
+}
+
+@utility tilt {
+  transition:
+    transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1),
+    box-shadow 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+  transform-style: preserve-3d;
+  @media (hover: hover) {
+    &:hover {
+      transform: perspective(1100px) rotateX(2.5deg) rotateY(-3.5deg) translateY(-8px);
+      box-shadow: var(--shadow-lift);
+    }
+  }
+}
+
+@utility float-slow {
+  animation: kamso-float 9s ease-in-out infinite;
+}
+
+@utility float-slower {
+  animation: kamso-float 13s ease-in-out infinite reverse;
+}
+
+@keyframes kamso-float {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -14px;
+  }
+}
+
+/* Scroll reveal: content is visible by default; only sections below the fold are held back. */
+.reveal {
+  transition:
+    opacity 0.9s ease,
+    transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.reveal.reveal-pending {
+  opacity: 0;
+  transform: translateY(26px);
+}
+
+.photo-zoom img {
+  transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+@media (hover: hover) {
+  .photo-zoom:hover img {
+    transform: scale(1.05);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal,
+  .reveal.reveal-pending {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .float-slow,
+  .float-slower {
+    animation: none;
+  }
+
+  .tilt,
+  .photo-zoom img {
+    transition: none;
+  }
+
+  .tilt:hover,
+  .photo-zoom:hover img {
+    transform: none;
   }
 }
