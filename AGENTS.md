@@ -33,6 +33,6 @@ use the editor.
 
 - Business details, WhatsApp messages, navigation, services, academy programmes, products and gallery items live in `src/content/site.ts`; pages read from it. Why: one place to correct a fact, and contact details stay consistent everywhere.
 - Pages refer to photographs only by key from `src/content/photos.ts` through `<Photo name>`; never hard-code an image URL in a page. Why: the salon's own photos can replace stock ones in one file.
-- Photographs are stored as Lovable assets in two WebP sizes (`<key>.webp` at 1280px wide and `<key>-sm.webp` at 640px). Why: `<Photo>` builds its `srcset` from that pair.
+- Photographs are plain files in `public/images/photos/` in two WebP sizes (`<key>.webp` at 1280px wide and `<key>-sm.webp` at 640px), referenced as `/images/photos/...`; never Lovable asset pointers. Why: the site must show its photos on any host (Vercel, Netlify), and `<Photo>` builds its `srcset` from that pair.
 - Dripping glass panels come from `src/components/site/LiquidGlass.tsx`; reuse it instead of new clip-path shapes. Why: one measured path keeps the drips consistent and responsive.
 - The contact form's rules live in `src/lib/contact.ts` and are used by both the form and the server function. Why: the browser and server can never disagree on what is valid.
